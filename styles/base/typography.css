@@ -1,0 +1,37 @@
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-sm);
+  color: var(--grey-500);
+  line-height: 1.6;
+  font-family: var(--ff-text);
+}
+
+h1 {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-sm);
+}
+
+.card__subtitle {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-lg);
+}
+
+.card__description {
+    margin-top: var(--sp-md);
+    font-weight: var(--fw-md);
+}
+
+.card__grid-title {
+    font-size: 2rem;
+    font-weight: var(--fw-lg);
+}
+
+.card__grid-description {
+  font-weight: var(--fw-md);
+  font-size: 1.3rem;
+  color: var(--grey-400);
+}

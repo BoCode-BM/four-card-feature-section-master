@@ -1,0 +1,28 @@
+:root {
+  --primary-red: hsl(0, 78%, 62%);
+  --primary-cyan: hsl(180, 62%, 55%);
+  --primary-orange: hsl(34, 97%, 64%);
+  --primary-blue: hsl(212, 86%, 64%);
+
+  --grey-500: hsl(234, 12%, 34%);
+  --grey-400: hsl(212, 6%, 44%);
+  --white: hsl(0, 0%, 100%);
+
+  --ff-text: "Poppins", sans-serif;
+
+  --fs-md: 1.5rem;
+  --fs-lg: 2.4rem;
+  --fs-xl: 3.2rem;
+  --fs-xxl: 4.2rem;
+
+  --fw-sm: 200;
+  --fw-md: 400;
+  --fw-lg: 600;
+
+  --sp-sm: 1rem;
+  --sp-md: 2rem;
+  --sp-lg: 3rem;
+  --sp-xl: 4rem;
+
+  --radius-sm: 0.6rem;
+}
