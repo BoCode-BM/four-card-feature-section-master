@@ -70,9 +70,9 @@ body {
 }
 
 @media (min-width: 768px) {
-    .card__description {
-        padding: 0 31%;
-    }
+  .card__description {
+    padding: 0 31%;
+  }
 
   .card__title {
     font-size: var(--fs-xxl);
